@@ -102,5 +102,6 @@ The model produces both:
 These probability scores can be used to rank customers by risk and to flag high-risk customers for review.
 
 ## Notes
-- This dataset represents customers from a single financial institution and region.  
-- The pipeline is designed to be retrained on other institutions’ customer data.
+This dataset represents customers from a single financial institution and region.  
+
+The pipeline is designed to be retrained on other institutions’ customer data.
